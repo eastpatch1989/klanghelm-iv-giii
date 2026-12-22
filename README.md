@@ -62,3 +62,4 @@ Adopt the habit of setting input gain by the LED rather than by eye on the knob,
 Klanghelm and IVGI are trademarks of their respective owner. This page is an independent write-up about the Windows plugin and is not affiliated with or endorsed by the vendor. Settings described here are opinion and may differ from the current build.
 
 <!-- m:1998ce1fc1 -->
+
